@@ -1,0 +1,6 @@
+<h1>Dashboard Admin</h1>
+<p>Selamat datang di halaman Admin.</p>
+<form method="POST" action="{{ route('logout') }}">
+    @csrf
+    <button type="submit">Logout</button>
+</form>
